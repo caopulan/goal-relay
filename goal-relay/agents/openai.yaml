@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal Relay"
+  short_description: "Hand off long waits without token burn"
+  default_prompt: "Use $goal-relay to launch this experiment, monitor it by heartbeat, and restart goals only when action is needed."
